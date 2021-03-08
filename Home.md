@@ -4,12 +4,16 @@ We are the Group doing the job for a client that wanted a Premier league table i
 
 ## The roles
 * Systems Analyst / Coordinator role
-> this role will have a mixed job for the group it will be a position to analyzing, modeling, designing and assigning developers to roles for the task at hand,  
+
+This role will have a mixed job for the group it will be a position to analyzing, modeling, designing and assigning developers to roles for the task at hand, I will be making a road map of information that the developer can follow to make code that comes out and linked to the document. 
+
 * Developer role 
+
+The is the main programmer and be the one to solve errors in the code. They will be taking ownership of the problems solved. The developer will be helping each other to 
 
 ## Our team is made up of two Developers and one analyst.
  
 * Dexter
 * Cameron
 * Joe  
-
+* 
