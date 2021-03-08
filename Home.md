@@ -13,7 +13,7 @@ The is the main programmer and be the one to solve errors in the code. They will
 
 ## Our team is made up of two Developers and one analyst.
  
-* Dexter
-* Cameron
-* Joe  
+* Dexter / Deveolper 
+* Cameron / anaylst 
+* Joe  / Deveolper
 * 
