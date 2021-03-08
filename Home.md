@@ -9,11 +9,11 @@ This role will have a mixed job for the group it will be a position to analyzing
 
 * Developer role 
 
-The is the main programmer and be the one to solve errors in the code. They will be taking ownership of the problems solved. The developer will be helping each other to 
+The is the main programmer and be the one to solve errors in the code. They will be taking ownership of the problems solved. The developer will be helping each other to make the code better, then reporting the issues to the analyst to the work out how to solve them.  
 
 ## Our team is made up of two Developers and one analyst.
  
 * Dexter / Deveolper 
 * Cameron / anaylst 
 * Joe  / Deveolper
-* 
+* E-Mukhito / anaylst
