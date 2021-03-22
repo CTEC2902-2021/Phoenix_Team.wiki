@@ -16,4 +16,4 @@ The is the main programmer and be the one to solve errors in the code. They will
 * Dexter / Deveolper 
 * Cameron / anaylst 
 * Joe  / Deveolper
-* E-Mukhito / anaylst
+* Emmanual / anaylst
