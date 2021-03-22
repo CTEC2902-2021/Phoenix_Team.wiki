@@ -13,6 +13,6 @@ my role in the group is as an analyst and coordinator are to make all the docume
 - I have done the research out of the 2 ways to make an MVC project and picked the empty one. 
 - I have pushed this through to the GitHub repository to start the coding.   
 
-# Error Encountered
+# Error's Encountered
 
 - we have had issues getting the main Files Up on GitHub this started last week and have had time to sort out the problem I got a meeting with the Developer together to work out this issue so they can start working. 
