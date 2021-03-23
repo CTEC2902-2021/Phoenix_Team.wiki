@@ -14,6 +14,6 @@ The is the main programmer and be the one to solve errors in the code. They will
 ## Our team members and job titles 
  
 * Dexter / Deveolper 
-* Cameron / anaylst 
+* Cameron / anaylst/coordinator
 * Joe  / Deveolper
 * Emmanual / anaylst
