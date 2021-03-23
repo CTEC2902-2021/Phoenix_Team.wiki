@@ -1,8 +1,8 @@
-## The role I took for the project is Developer Role.
+### The role I took for the project is Developer Role.
 
 This role is the main programmer and will be the one to solve errors in the code. Myself and Joe will be helping each other to make the code better as we are the two developers for this project, then reporting the issues to the analyst in Cameron or Emmanuel to the work out how to solve them.
 
-**Work Completed:**
+### Work Completed:
 - I setup the initial project file and pushed it to the GitHub repository.
 - I created the "Teams" page, and all top 10 individual teams pages by adding each of them to the views folder.
 - I added a testing project and "LeagueControllerTest.cs" as a test unit.
