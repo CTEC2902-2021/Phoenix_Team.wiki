@@ -6,9 +6,9 @@ my role in the group is as an analyst and coordinator are to make all the docume
 ###  Usecases 
 [UseCases](https://github.com/DMU-CTEC2902-2021/Phoenix_Team/issues/10#issue-838695020)
 ###  Class Diagrams 
-[Class Diagram](https://github.com/DMU-CTEC2902-2021/Phoenix_Team/issues/9#issue-838694548)
+[Class diagram](https://github.com/DMU-CTEC2902-2021/Phoenix_Team/issues/13#issue-838745166)
 ###  Interface Design
-[Interface Design](https://github.com/DMU-CTEC2902-2021/Phoenix_Team/issues/12#issue-838738890)
+
 
 # Work I Have Done
 
