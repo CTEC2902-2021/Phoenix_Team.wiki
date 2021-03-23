@@ -1,7 +1,7 @@
 The role I have for this project was Systems Analyst/Coordinator.
 
 ## The Role: 
-my role in the group is as an analyst and coordinator are to make all the documentation and make sure all the way the code in making a tackled happens the right way, I will have to make the use cases diagrams, class diagrams, and interface designs for the program we are making other note-taking and issue tracking will be made and it will be my job to discuss the way we resolve the errors to the code. 
+My role in the group is as an analyst and coordinator are to make all the documentation and make sure all the way the code in making a tackled happens the right way, I will have to make the use cases diagrams, class diagrams, and interface designs for the program we are making other note-taking and issue tracking will be made and it will be my job to discuss the way we resolve the errors to the code. 
 
 ###  Usecases 
 [UseCases](https://github.com/DMU-CTEC2902-2021/Phoenix_Team/issues/10#issue-838695020)
