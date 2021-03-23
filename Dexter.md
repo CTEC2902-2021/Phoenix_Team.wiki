@@ -1,6 +1,6 @@
 The role I took for the project is Developer Role.
 
-This role is the main programmer and will be the one to solve errors in the code. Myself and Joe will be helping each other to make the code better as we are the two developers for this project, then reporting the issues to the analyst in Cameron or Em to the work out how to solve them.
+This role is the main programmer and will be the one to solve errors in the code. Myself and Joe will be helping each other to make the code better as we are the two developers for this project, then reporting the issues to the analyst in Cameron or Emmanuel to the work out how to solve them.
 
 Work Completed:
 - I setup the initial project file and pushed it to the GitHub repository.
