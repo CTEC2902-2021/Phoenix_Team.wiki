@@ -6,4 +6,4 @@ This role is the main programmer and will be the one to solve errors in the code
 - I setup the initial project file and pushed it to the GitHub repository.
 - I created the "Teams" page, and all top 10 individual teams pages by adding each of them to the views folder.
 - I added a testing project and "LeagueControllerTest.cs" as a test unit.
-- I created two class one called "Teams" and another called "Players" and I aadded in all the attritubes needed for each class following the class diagrams for the system.
+- I created two classes under the "Models" folder one called "Teams" and another called "Players" and I added in all the attritubes needed for each class following the class diagrams for the system.
