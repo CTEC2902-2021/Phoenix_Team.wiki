@@ -1,6 +1,8 @@
 # Welcome to the Phoenix_Team wiki!
 
-We are the Group doing the job for a client that wanted a Premier league table information website. this will have the top ten teams/football clubs of the premier league on it. This will also show the premier league table and all the positions. this will let you the user to select football clubs to see more information. more information including a page for all their team information. 
+We are the Group doing the job for a client that wanted a Premier league table information website. This will have the top ten teams/football clubs of the premier league on it. This will also show the premier league table and all the positions. this will let you the user to select football clubs to see more information. more information including a page for all their team information. 
+
+Other functionality includes being about to watch small clips of the games that have already been played. Another one is being about to see how many fans a player has on his personal page. you will be able to make an account or register with the website. 
 
 ## The roles
 * Systems Analyst / Coordinator role
