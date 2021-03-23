@@ -14,7 +14,8 @@ my role in the group is as an analyst and coordinator are to make all the docume
 
 - I Have Made the Readme. File to the GitHub this is to give the Developer information about the project for the client.
 - I have done the research out of the 2 ways to make an MVC project and picked the empty one. 
-- I have pushed this through to the GitHub repository to start the coding.   
+- I have pushed this through to the GitHub repository to start the coding.  
+- I have created all the documentation for web application this includes the: Use case diagram, Class Diagram and main page design.
 
 # Error's Encountered
 
