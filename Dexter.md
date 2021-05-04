@@ -7,3 +7,4 @@ This role is the main programmer and will be the one to solve errors in the code
 - I created the "Teams" page, and all top 10 individual teams pages by adding each of them to the views folder.
 - I added a testing project and "LeagueControllerTest.cs" as a test unit.
 - I created two classes under the "Models" folder one called "clsTeams" and another called "clsPlayers" and I added in all the attritubes needed for each class following the class diagrams for the system.
+- I added TeamsModel and code for it, also I added a timer onto the homepage.
