@@ -10,4 +10,5 @@ This role is the main programmer and will be the one to solve errors in the code
 - I added TeamsModel and code for it, also I added a timer onto the homepage.
 - I added 4 more tests in the testing project; "Index", "TeamName", "TeamHasWins", "TeamislookingformoreWins".
 - I improved on the code on "index.cshtml" page and "teams.cshtml" page, they both have more information on them and depending on the amount of wins each team has they display a message.
+- I added code to "homecontroller.cs" class for actionresult method details.
  
