@@ -13,4 +13,5 @@ This role is the main programmer and will be the one to solve errors in the code
 - I improved on the code on "index.cshtml" page and "teams.cshtml" page, they both have more information on them and depending on the amount of wins each team has they display a message.
 - I added code to "homecontroller.cs" class for actionresult method details.
 - I fixed error when using two controllers in HomeControllerTest.cs under "Teamislookingformorewins" test method.
+- I added code to the Arsenal.cshtml page and TeamsModel.cs to display the teams information.
  
