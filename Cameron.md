@@ -18,6 +18,9 @@ My role in the group is as an analyst and coordinator are to make all the docume
 - I have pushed this through to the GitHub repository to start the coding.  
 - I have created all the documentation for web application this includes the: Use case diagram, Class Diagram and main page design.
 
+the Documentation 
+[Advanced documentation ](https://github.com/DMU-CTEC2902-2021/Phoenix_Team/issues/20#issue-878231536)
+
 # Error's Encountered
 
 - we have had issues getting the main Files Up on GitHub this started last week and have had time to sort out the problem I got a meeting with the Developer together to work out this issue so they can start working. 
