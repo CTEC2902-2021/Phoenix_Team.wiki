@@ -16,7 +16,12 @@ My role in the group is as an analyst and coordinator are to make all the docume
 - I Have Made the Readme. File to the GitHub this is to give the Developer information about the project for the client.
 - I have done the research out of the 2 ways to make an MVC project and picked the empty one. 
 - I have pushed this through to the GitHub repository to start the coding.  
-- I have created all the documentation for web application this includes the: Use case diagram, Class Diagram and main page design.
+- I have created all the documentation for the web application this includes the: Use case diagram, Class Diagram, and main page design.
+- I have kept a log in the documentation of all the errors that the developers had throughout the code.
+- I made sure that there was a plan to get around any error whether that was emailing the lecturer or trying to get a meeting together to discuss the issue at hand. 
+- I and dexter the developer had regular meetings and communication throughout the work. this would happen on Friday so I could know what had been done all week and get ready for the week ahead. 
+- I moved the error log to the documentation below to have more room and acquire more informtion 
+- I made all the designs for all the rest of the pages and demonstrated the way you would get around the website itself. 
 
 the Documentation 
 [Advanced documentation ](https://github.com/DMU-CTEC2902-2021/Phoenix_Team/issues/20#issue-878231536)
